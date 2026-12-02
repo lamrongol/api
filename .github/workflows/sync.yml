@@ -1,9 +1,9 @@
 name: Sync
 
 on:
-  schedule:
-    - cron: '27 1 * * *'
-      timezone: 'Asia/Tokyo'
+  # schedule:
+  #   - cron: '27 1 * * *'
+  #     timezone: 'Asia/Tokyo'
   workflow_dispatch:
 
 concurrency:
