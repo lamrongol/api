@@ -25,6 +25,8 @@ jobs:
         php-version:
           - '8.5'
     steps:
+      - name: Wait for 1 minute
+        run: sleep 60
       - name: Setup PHP ${{ matrix.php-version }}
         uses: shivammathur/setup-php@v2
         with:
